@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ConnectHub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>ConnectHub</h1>
+
+        <p>
+            Encontre profissionais rapidamente
+        </p>
+
+    </header>
+
+    <section class="filters">
+
+        <input type="text" id="searchInput" placeholder="Pesquisar usuário">
+
+        <select id="sortSelect">
+
+            <option value="az">
+                Nome A-Z
+            </option>
+
+            <option value="za">
+                Nome Z-A
+            </option>
+
+        </select>
+
+    </section>
+
+    <div id="loading">
+
+        Carregando usuários...
+
+    </div>
+
+    <section id="usersContainer">
+
+    </section>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
